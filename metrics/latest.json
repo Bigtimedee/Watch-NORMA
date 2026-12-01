@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "report_date": "2026-11-29",
+  "report_date": "2026-11-30",
   "timezone": "America/Chicago",
-  "generated_at": "2026-12-01T01:29:14.347Z",
+  "generated_at": "2026-12-01T12:14:23.715Z",
   "project_ref": "shijrazlzawjpobrpmnt",
   "query_endpoint": "read-only",
   "definitions": {
@@ -31,11 +31,11 @@
     "users_total": 38,
     "profiles_total": 37,
     "new_signups_yesterday": 0,
-    "auth_sign_ins_yesterday": 0,
-    "dau": 3,
+    "auth_sign_ins_yesterday": 1,
+    "dau": 1,
     "wau": 5,
     "mau": 6,
-    "push_sent_yesterday": 4,
+    "push_sent_yesterday": 1,
     "push_failed_yesterday": 0,
     "push_alerts_read_yesterday": 0,
     "referral_codes_total": 8,
@@ -49,7 +49,7 @@
     "social_posts_published_yesterday_by_platform": {},
     "content_calendar_published_yesterday_by_platform": {},
     "content_calendar_due_yesterday_by_status": {
-      "failed": 14,
+      "failed": 5,
       "paused": 3
     },
     "content_calendar_crosspost_yesterday": {
@@ -63,17 +63,16 @@
     "content_calendar_crosspost_errors_yesterday": {},
     "content_calendar_published_yesterday_by_source": {},
     "content_calendar_failed_reasons_recent": {
-      "Twitter API error 402: {\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}": 40
+      "Twitter API error 402: {\"detail\":\"credits depleted\",\"status\":402,\"title\":\"Payment Required\",\"type\":\"https://api.x.com/2/problems/credits-depleted\"}": 34
     },
     "content_calendar_stuck_publishing": 0,
     "live_moments_yesterday_by_outcome": {
-      "live_moment:queued": 10,
-      "live_moment:skipped": 1,
+      "live_moment:queued": 1,
       "todays_games:queued": 1
     },
     "social_metrics_daily_summary_latest": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "likes": null,
         "views": null,
         "follows": null,
